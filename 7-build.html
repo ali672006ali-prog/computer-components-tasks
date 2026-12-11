@@ -127,6 +127,16 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 .card h3,.card p,.fact span,.fact b{text-align:right}
 .chips{flex-wrap:wrap}
 /* ---------- task page responsive ---------- */
+@media (max-width:900px){
+  .brief{grid-template-columns:1fr !important}
+  .fgrid{grid-template-columns:1fr !important}
+  .shots .grid{grid-template-columns:1fr !important}
+  .facts{grid-template-columns:1fr 1fr}
+  .fac{display:none}
+  .topbar{padding:14px 18px;gap:10px;flex-wrap:wrap}
+  .pnav{flex-direction:column;gap:10px;text-align:center}
+  footer{flex-direction:column;gap:10px;text-align:center}
+}
 @media (max-width:600px){
   .topbar{padding:13px 14px;gap:10px}
   .brand b{font-size:14px}
@@ -227,4 +237,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 <footer><div><b>مكونات الحاسب الآلي — لطلاب ذوي صعوبات التعلم</b><div class="goldline"></div></div><div>إعداد: علي عباس علي · كلية التربية النوعية — جامعة المنوفية · ٢٠٢٦</div></footer>
 </div>
 </body>
- </html>
+        </html>
