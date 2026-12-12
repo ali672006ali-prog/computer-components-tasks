@@ -34,7 +34,8 @@ body{font-family:"Noto Sans Arabic",sans-serif;background:var(--cream);color:var
 .hero svg.deco{position:absolute;inset:0;width:100%;height:100%}
 .hero .inner{position:relative;display:grid;grid-template-columns:1fr 380px;gap:48px;align-items:center}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-family:"Noto Kufi Arabic";font-size:13px;color:var(--gold2);border:1px solid rgba(201,162,39,.45);border-radius:100px;padding:7px 16px;background:rgba(201,162,39,.10)}
-h1{font-family:"Noto Kufi Arabic";font-weight:900;font-size:76px;line-height:1.28;margin:26px 0 0;letter-spacing:-.5px}
+h1{font-family:"Noto Kufi Arabic";font-weight:900;font-size:60px;line-height:1.28;margin:26px 0 0;letter-spacing:-.5px}
+h1 .nb{white-space:nowrap}
 h1 .gold{color:var(--gold2)}
 .rule{width:120px;height:5px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:4px;margin:26px 0 22px}
 .lede{font-size:20px;line-height:2;color:#CBD9E4;max-width:760px}
@@ -111,6 +112,7 @@ a.pill:hover{border-color:var(--gold);color:#000}
 .pnav a.next{text-align:left}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 .card h3,.card p,.fact span,.fact b{text-align:right}
+.chips{flex-wrap:wrap}
 /* ---------- home responsive ---------- */
 @media (max-width:1100px){
   .topbar{padding:18px 32px}
@@ -190,7 +192,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
   <div class="inner">
     <div>
       <span class="kicker">كلية التربية النوعية — جامعة المنوفية</span>
-      <h1>مكونات الحاسب الآلي<br><span class="gold">لطلاب ذوي صعوبات التعلم</span></h1>
+      <h1><span class="nb">مكونات الحاسب الآلي</span><br><span class="gold">لطلاب ذوي صعوبات التعلم</span></h1>
       <div class="rule"></div>
       <p class="lede">توثيق عملي لست مهام أُنجزت على ست منصات رقمية: من إعداد المادة العلمية إلى العرض التقديمي والألعاب والاختبارات والفصل الإلكتروني، ثم توثيق بناء هذا الموقع نفسه.</p>
       <div class="heroMeta">
@@ -272,4 +274,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 </footer>
 </div>
 </body>
-</html>
+   </html>
